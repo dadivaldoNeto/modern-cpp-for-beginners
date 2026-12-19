@@ -1,6 +1,5 @@
 #include <iostream>
 
-
 #define Print_var(object_type, object) std::cout << "The value of a " << #object_type << " variable is: " << object << '\n';
 
 int main() {
