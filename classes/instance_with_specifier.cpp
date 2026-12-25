@@ -15,7 +15,7 @@ class MyClass
 	public:
 		void setx(int);
 		int getx(void) const;
-}
+};
 
 void MyClass::setx(int v)
 {
